@@ -8,6 +8,13 @@ Ik kan het beste beginnen met het uitleggen wat Docker nu precies is.
 
 ![1_2QYim4bJ9LyO1pziQNJXMA](https://github.com/user-attachments/assets/98ccd40a-8227-440a-b480-39de7b7d189a)
 
+De vraag is nu hoe installeer je Docker desktop nou dat kan volgens deze link:[Docker Desktop](https://www.docker.com/101-tutorial/)
+Dan zou je normaal gezien dit scherm moeten zien: 
+![image](https://github.com/user-attachments/assets/99d4ba18-3e63-47d7-bc9d-3c24916620d8)
+
+
+
+
 
 
 
