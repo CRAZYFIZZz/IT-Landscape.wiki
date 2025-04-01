@@ -12,6 +12,15 @@ De vraag is nu hoe installeer je Docker desktop nou dat kan volgens deze link:[D
 Dan zou je normaal gezien dit scherm moeten zien: 
 ![image](https://github.com/user-attachments/assets/99d4ba18-3e63-47d7-bc9d-3c24916620d8)
 
+Als eerste druk je op de installeer Docker Desktop knop, en niet de beta versie.
+![image](https://github.com/user-attachments/assets/d282d5a3-b06a-4ab3-a2c2-5626cd117038)
+
+Oke Prima! Dan zou je nu normaal gezien een plaats kunnen kiezen waar je de docker installer exe wilt plaatsen en zo niet dan zou de exe file waarschijnlijk bij downloads staan. Wanneer dit helemaal is geinstalleerd dubbbel klik je op de exe file en dan zou er een scherm moeten opkomen dit kan of te wel updating zijn of unpacking the files: 
+![image](https://github.com/user-attachments/assets/b7e8840b-38e0-4305-840e-3ae4b04473d5)
+Dit kan even duuren maar dat is normaal.
+
+
+
 
 
 
