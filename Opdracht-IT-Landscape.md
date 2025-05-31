@@ -24,8 +24,31 @@ Vervolgens mag je Docker Dekstop runnen en dan zal je op de beginpagina terecht 
 <img width="947" alt="image" src="https://github.com/user-attachments/assets/914cee19-9571-49d4-bd3b-e39279e6c08b" />
 Nu zal je op sign in moeten drukken om in te loggen!
 Nu dat dit allemaal gedaan is wordt het tijd voor de eerste basiccommando's. Dit doen we in de cmd promp van je computer zelf dit doen we niet in de terminal van Docker Desktop zelf.
--Detach mode:
-Je zal eerst deze commando uit moeten voeren "docker run -dp 80:80 docker/getting-started"
+Ik laat hier al paar basiscommandos zien.
+Ik zal ten eerste laten zien hoe je een image moet maken:
+Met een Docker-image stop je je hele app, inclusief alles wat die nodig heeft in 1 image. Daardoor draait die overal hetzelfde, of dat nou op je laptop is of in de cloud. Handig om te delen en snel te starten, en je voorkomt gezeur zoals "Maar bij mij werkt die wel?".
+We hebben hiervoor ook een repository nodig. Ik heb nu als voorbeeld op "Docker" Opgezocht op github en daar zie je meerdere repository's. ik gebruik nu als voorbeeld de respository van https://github.com/docker/welcome-to-docker . Hier gebruik je vervolgens de git clone van zoals hieronder in de afbeelding.:
+![afbeelding](https://github.com/user-attachments/assets/7fdce39b-5ab0-4dcd-b59d-4508e5e0ebc4)
+Als u dit ziet dan weet u zeker dan ge de commando juist hebt uitgevoerd.
+Je kan via de "cd" commando ook altijdd wisselen van directory. Ik zal mijn terminal laten zien als refrence:
+![afbeelding](https://github.com/user-attachments/assets/f12bc21e-6ac5-49c4-85be-5f30da63b633)
+Dit is ook een commando wat je buiten het gebruik van docker kan gebruiken "cd" betekent gewoon "Change_Directory".
+Als je de versie van je docker wilt zien dan gebruik je simpel weg de docker --version commando: 
+![afbeelding](https://github.com/user-attachments/assets/1bc1d8f0-86bc-484e-b40f-cac91e1fe140)
+Dan weet je altijd zeker dat je de juiste versie gebruikt of de nieuwste versie van docker gebruikt.
+Er zijn nog veel meer commandos in Docker maar de laatste essentiele commando is de docker build commando.
+
+-------------------------------
+
+Ik zal nu uitleggen wat precies een docker file is.
+Een Docker file is eigenlijk gewoon een tekstbestand wat in staat wat er in een image moet gebeuren, hierdoor bestaat een docker image.
+ik laat zien hoe dit moet via het gebruik van visual studio code. zorg er zeker voor dat je een nieuwe file aanmaakt genaamd "dockerfile" 
+![afbeelding](https://github.com/user-attachments/assets/e94aec49-4666-438a-a78c-d9e7eb96c99b)
+
+
+
+
+
 
 
 
