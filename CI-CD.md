@@ -32,6 +32,8 @@ je ziet nu ook dat je alles gecloned hebt
 
 ![afbeelding](https://github.com/user-attachments/assets/6ebd1beb-ef89-4048-b7fb-93d61cba4be0)
 
+Nu moeten we ook een repository hebben ik zal de commands uitleggen en dan stap voor stap uitleggen wat het precies doet:
+
 
 
 
