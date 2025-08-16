@@ -43,6 +43,16 @@ Verolgens commiten we het:
 <img width="775" height="129" alt="afbeelding" src="https://github.com/user-attachments/assets/9041a306-30b9-462c-a908-05cd58535685" />
  Nu zetten we alles op de main branch 
 <img width="790" height="80" alt="afbeelding" src="https://github.com/user-attachments/assets/cc07b673-d84d-4737-9826-c2720eea1656" />
+Nu voegen we de origin toe
+<img width="836" height="28" alt="afbeelding" src="https://github.com/user-attachments/assets/eced3f01-b351-4382-bb9b-b10eea4ab58e" />
+
+en nu pushen we de code naar github
+<img width="846" height="253" alt="afbeelding" src="https://github.com/user-attachments/assets/adc6f24b-646c-4b75-9274-6d3e82563154" />
+
+je ziet nu ook dat de eerste commit is toegevoegd 
+<img width="1908" height="825" alt="afbeelding" src="https://github.com/user-attachments/assets/3d25129b-aa95-4340-94d0-88648a3d8917" />
+
+
 
 
 
