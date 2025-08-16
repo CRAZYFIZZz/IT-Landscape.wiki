@@ -32,7 +32,17 @@ je ziet nu ook dat je alles gecloned hebt
 
 ![afbeelding](https://github.com/user-attachments/assets/6ebd1beb-ef89-4048-b7fb-93d61cba4be0)
 
-Nu moeten we ook een repository hebben ik zal de commands uitleggen en dan stap voor stap uitleggen wat het precies doet:
+Hoe koppelen we nu dan onze code aan een github repository?
+in je terminalvan je vs code type je dit als eerste
+<img width="984" height="97" alt="afbeelding" src="https://github.com/user-attachments/assets/c098c7db-b840-4a40-9cc5-4ac98ff260c9" />
+ dan type je dit
+<img width="799" height="62" alt="afbeelding" src="https://github.com/user-attachments/assets/77ee9069-b4e0-447a-9c05-7c4c969a3641" />
+hiermee voeg je alle bestanden toe
+
+Verolgens commiten we het: 
+<img width="775" height="129" alt="afbeelding" src="https://github.com/user-attachments/assets/9041a306-30b9-462c-a908-05cd58535685" />
+ Nu zetten we alles op de main branch 
+<img width="790" height="80" alt="afbeelding" src="https://github.com/user-attachments/assets/cc07b673-d84d-4737-9826-c2720eea1656" />
 
 
 
