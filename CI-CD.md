@@ -54,6 +54,7 @@ je ziet nu ook dat de eerste commit is toegevoegd
 
 
 
+Het enige wat nu nog gedaan moet worden is de pipeline opzetten.
 
 
 
