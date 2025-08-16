@@ -19,3 +19,5 @@ Je ziet dus dat Drupal een wereldwijde impact heeft geleverd.
 
 ![afbeelding](https://github.com/user-attachments/assets/fabbfd80-f98d-4751-87e7-c94b31f0f8c7)
 
+
+Je kan veel dingen doen met drupal websites maken of cv's maken etc. Ik ga laten zien hoe je via drupal een cv kan maken.
