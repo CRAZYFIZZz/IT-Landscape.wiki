@@ -68,42 +68,42 @@ Dit is de inhoud wat ik heb toegevoegd
 <img width="722" height="766" alt="afbeelding" src="https://github.com/user-attachments/assets/f229c17f-cf21-4eb3-ba5b-9e05d8412495" />
 IK zal nu ook de code stuk voor stuk uitleggen
 name: Build and Push Docker Image
-# Dit is de naam van de workflow, verschijnt in GitHub Actions tab.
+Dit is de naam van de workflow, verschijnt in GitHub Actions tab.
 
 on:
   push:
     branches: [ "main" ]
-# 'on' bepaalt wanneer de workflow start.
-# Hier: bij elke push naar de branch 'main'.
+'on' bepaalt wanneer de workflow start.
+Hier: bij elke push naar de branch 'main'.
 
 env:
   REGISTRY: ghcr.io
   IMAGE_NAME: ${{ github.repository }}
-# 'env' = omgevingsvariabelen die later in de code gebruikt worden.
-# REGISTRY = container registry (GitHub Container Registry = ghcr.io).
-# IMAGE_NAME = repo naam (bv. gebruiker/project), automatisch ingevuld.
+'env' = omgevingsvariabelen die later in de code gebruikt worden.
+REGISTRY = container registry (GitHub Container Registry = ghcr.io).
+IMAGE_NAME = repo naam (bv. gebruiker/project), automatisch ingevuld.
 
 permissions:
   contents: read
   packages: write
   id-token: write
-# 'permissions' geeft rechten aan de workflow.
-# contents: read → mag code uit de repo lezen.
-# packages: write → mag Docker images pushen naar registry.
-# id-token: write → nodig voor authenticatie bij GitHub.
+'permissions' geeft rechten aan de workflow.
+contents: read → mag code uit de repo lezen.
+packages: write → mag Docker images pushen naar registry.
+id-token: write → nodig voor authenticatie bij GitHub.
 
 jobs:
   build-and-push:
     runs-on: ubuntu-latest
-# 'jobs' = taken die de workflow uitvoert.
-# build-and-push = job naam.
-# runs-on: ubuntu-latest → de job draait op een Ubuntu machine.
+'jobs' = taken die de workflow uitvoert.
+build-and-push = job naam.
+runs-on: ubuntu-latest → de job draait op een Ubuntu machine.
 
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
-# Stap 1: code uit de repository binnenhalen.
-# Zonder dit kan Docker niks bouwen, want de code moet lokaal aanwezig zijn.
+Stap 1: code uit de repository binnenhalen.
+Zonder dit kan Docker niks bouwen, want de code moet lokaal aanwezig zijn.
 
       - name: Log in to registry
         uses: docker/login-action@v2
@@ -111,19 +111,19 @@ jobs:
           registry: ${{ env.REGISTRY }}
           username: ${{ github.actor }}
           password: ${{ secrets.GITHUB_TOKEN }}
-# Stap 2: inloggen bij de container registry.
-# registry = ghcr.io
-# username = de gebruiker die de workflow uitvoert.
-# password = GitHub token (automatisch gegenereerd geheim).
+Stap 2: inloggen bij de container registry.
+registry = ghcr.io
+username = de gebruiker die de workflow uitvoert.
+password = GitHub token (automatisch gegenereerd geheim).
 
       - name: Extract Docker metadata
         id: meta
         uses: docker/metadata-action@v4
         with:
           images: ${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}
-# Stap 3: metadata maken (tags, labels).
-# id: meta → hiermee kan je outputs later terugvinden.
-# images = volledige naam van het Docker image: ghcr.io/user/repo.
+Stap 3: metadata maken (tags, labels).
+id: meta → hiermee kan je outputs later terugvinden.
+images = volledige naam van het Docker image: ghcr.io/user/repo.
 
       - name: Build and Push Docker image
         uses: docker/build-push-action@v4
@@ -132,12 +132,8 @@ jobs:
           push: true
           tags: ${{ steps.meta.outputs.tags }}
           labels: ${{ steps.meta.outputs.labels }}
-# Stap 4: Docker image bouwen en pushen.
-# context: . → map waar de Dockerfile staat (huidige map).
-# push: true → image wordt niet alleen gebouwd, maar ook naar registry gestuurd.
-# tags → labels voor image-versies (bv. latest of commit hash).
-# labels → extra metadata over de build.
-
-
-
-
+Stap 4: Docker image bouwen en pushen.
+context: . → map waar de Dockerfile staat (huidige map).
+push: true → image wordt niet alleen gebouwd, maar ook naar registry gestuurd.
+tags → labels voor image-versies (bv. latest of commit hash).
+labels → extra metadata over de build.
