@@ -137,3 +137,10 @@ context: . → map waar de Dockerfile staat (huidige map).
 push: true → image wordt niet alleen gebouwd, maar ook naar registry gestuurd.
 tags → labels voor image-versies (bv. latest of commit hash).
 labels → extra metadata over de build.
+
+We kunnen dit vervolgens ook commiten
+<img width="427" height="67" alt="afbeelding" src="https://github.com/user-attachments/assets/802d2a8d-bb06-4895-a047-eccc5a19019c" />
+
+Nu kan je ook op github de commmit zien. 
+<img width="1324" height="76" alt="afbeelding" src="https://github.com/user-attachments/assets/69207abc-0b6a-4d7a-a7d6-9e0fa5ffd445" />
+
