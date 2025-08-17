@@ -56,6 +56,13 @@ je ziet nu ook dat de eerste commit is toegevoegd
 
 Het enige wat nu nog gedaan moet worden is de pipeline opzetten.
 
+Nu we alle basis klaar hebben, is het tijd om een volgende stap te zetten. We willen namelijk dat er automatisch een Docker image wordt aangemaakt in onze GitHub repository, telkens wanneer we een wijziging doorvoeren en pushen. Hiervoor gaan we gebruikmaken van GitHub Actions.
+We maken een .github folder aan en daarin een workflows folder.
+het moet er zo uitzien
+<img width="257" height="74" alt="afbeelding" src="https://github.com/user-attachments/assets/06c25d8f-46c2-4207-9ddf-5c23e70607e8" />
+
+Weet ook zeker dat je deze extension download 
+<img width="1905" height="655" alt="afbeelding" src="https://github.com/user-attachments/assets/913b1d93-b227-41ad-8129-bb45029ce89c" />
 
 
 
